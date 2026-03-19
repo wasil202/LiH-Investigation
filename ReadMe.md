@@ -1,0 +1,1 @@
+Code used to simulate the dynamics of LiH using a qunatum computer Simulator
