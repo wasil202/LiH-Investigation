@@ -175,9 +175,3 @@ python vqe_surface_plot_ML.py
 * Wasil
 * GitHub: https://github.com/wasil202
 
----
-
-## ⭐ Acknowledgements
-
-* Qiskit documentation
-* Quantum chemistry research literature
